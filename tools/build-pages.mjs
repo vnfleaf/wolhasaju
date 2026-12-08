@@ -7,7 +7,7 @@ const root = new URL('../', import.meta.url);
 const R = p => JSON.parse(fs.readFileSync(new URL(p, root)));
 const T = R('data/texts.json'), site = R('site.json');
 const S = require('../lib/saju.js');
-const BASE = (site.url || '').replace(/\/?$/, '/'), NAME = site.name || '월하 사주';
+const BASE = (site.url || '').replace(/\/?$/, '/'), NAME = site.name || '리프사주';
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const MAIN = '癸己甲乙戊丙丁己庚辛戊壬';
 const jong = w => { const c = String(w).slice(-1).charCodeAt(0); return c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 > 0 };

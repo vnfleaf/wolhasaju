@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>월하 사주 - 무료 사주풀이 · 대운 · 이번 달 연애운 캘린더</title>
+<title>리프사주 - 무료 사주풀이 · 대운 · 이번 달 연애운 캘린더</title>
 <meta name="description" content="생년월일과 태어난 시간으로 보는 무료 사주풀이. 사주 원국과 오행, 타고난 성격, 10년 대운, 올해 운세, 이번 달 연애운 캘린더와 날짜별 운세까지.">
 <meta name="theme-color" content="#16121f">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://vnfleaf.github.io/wolhasaju/"><meta property="og:type" content="website"><meta property="og:site_name" content="월하 사주"><meta property="og:title" content="월하 사주 - 무료 사주풀이와 이번 달 연애운 달력"><meta property="og:description" content="생년월일만 넣으면 타고난 성격, 10년 대운, 올해 운세, 날짜별 연애운까지."><meta property="og:url" content="https://vnfleaf.github.io/wolhasaju/"><meta property="og:image" content="https://vnfleaf.github.io/wolhasaju/img/og-image.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://vnfleaf.github.io/wolhasaju/"><meta property="og:type" content="website"><meta property="og:site_name" content="리프사주"><meta property="og:title" content="리프사주 - 무료 사주풀이와 이번 달 연애운 달력"><meta property="og:description" content="생년월일만 넣으면 타고난 성격, 10년 대운, 올해 운세, 날짜별 연애운까지."><meta property="og:url" content="https://vnfleaf.github.io/wolhasaju/"><meta property="og:image" content="https://vnfleaf.github.io/wolhasaju/img/og-image.png"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
 <style>
@@ -139,7 +139,7 @@ details.du2 summary b{font-family:"Gowun Batang";font-size:19px}.ag{color:var(--
 .cal button.sel{background:#3e3049;border-color:var(--rose)}
 #others{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;margin:10px 0 0}#others a{flex:none}
 </style></head><body>
-<header class="top"><div class="wrap"><a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#d8b35c"/><circle cx="20" cy="11" r="10" fill="#16121f"/><rect x="5" y="20" width="3" height="7" rx="1" fill="#5fa36c"/><rect x="10" y="22" width="3" height="5" rx="1" fill="#d9634f"/></svg><b id="sname">월하 사주</b></a>
+<header class="top"><div class="wrap"><a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#d8b35c"/><circle cx="20" cy="11" r="10" fill="#16121f"/><rect x="5" y="20" width="3" height="7" rx="1" fill="#5fa36c"/><rect x="10" y="22" width="3" height="5" rx="1" fill="#d9634f"/></svg><b id="sname">리프사주</b></a>
 <span class="toplinks"><a href="#home">운세 고르기</a><a id="tarotlink" href="https://vnfleaf.github.io/moontarot/">리프타로</a></span></div></header>
 
 <main id="home" class="view wrap">
@@ -184,7 +184,7 @@ details.du2 summary b{font-family:"Gowun Batang";font-size:19px}.ag{color:var(--
  <div class="wrap" id="rst"></div>
  <div class="wrap"><div class="ad" id="ad-result"></div><div class="acts"><button class="pri" onclick="location.hash='home'" style="flex:1 1 100%;font-size:18px">다른 운세 보러 가기</button><button id="cp">결과 복사하기</button><button id="sh">사이트 공유하기</button></div></div>
 </main>
-<footer><div class="wrap">월하 사주의 풀이는 명리학을 바탕으로 한 재미용 해석이에요. 중요한 결정은 사주보다 당신의 판단과 주변 사람들의 조언을 믿어 주세요. 만세력 계산에는 lunar-javascript(MIT)를 썼어요. <a href="ilju/">60일주 풀이</a> · <span id="sister"></span></div></footer>
+<footer><div class="wrap">리프사주의 풀이는 명리학을 바탕으로 한 재미용 해석이에요. 중요한 결정은 사주보다 당신의 판단과 주변 사람들의 조언을 믿어 주세요. 만세력 계산에는 lunar-javascript(MIT)를 썼어요. <a href="ilju/">60일주 풀이</a> · <span id="sister"></span></div></footer>
 
 <script src="lib/lunar.min.js"></script>
 <script src="lib/saju.js"></script>
@@ -384,7 +384,7 @@ function prodGh(){if(!GH)return sec('사주 궁합','<p>상대 정보가 없어�
  +`<p class="small" style="text-align:center;margin-top:12px"><a href="#in-gh">다른 사람과 궁합 보기</a></p>`}
 
 function summaryText(){const c=C,dm=TX.dm[c.dmK],i=S.dayInfo(c,CY,CM,NOW.getDate()),ss=S.sinsal(c).map(x=>x.name);
- return `[${SITE.name||'월하 사주'}] ${PR(PROD).t}\n나는 ${c.P.day.k}일주, ${dm.name}${ss.length?' · '+ss.join(', '):''}\n오늘의 애정운 ${'♥'.repeat(i.love)} / 총운 ${'★'.repeat(i.all)}\n${location.href.split('#')[0]}`}
+ return `[${SITE.name||'리프사주'}] ${PR(PROD).t}\n나는 ${c.P.day.k}일주, ${dm.name}${ss.length?' · '+ss.join(', '):''}\n오늘의 애정운 ${'♥'.repeat(i.love)} / 총운 ${'★'.repeat(i.all)}\n${location.href.split('#')[0]}`}
 function resRender(){who();const cat=PROD.startsWith('m-')?PROD.slice(2):null;
  $('rst').innerHTML=cat?prodMonth(cat):({chart:prodChart,daeun:prodDaeun,year:prodYear,day:prodDay,gh:prodGh}[PROD]||prodChart)();
  const go=dd=>{SEL=[CAL[0],CAL[1],dd];GOVIEW=true;location.hash='r-day'};
@@ -396,7 +396,7 @@ function resRender(){who();const cat=PROD.startsWith('m-')?PROD.slice(2):null;
   $('rst').querySelectorAll('.cal [data-d]').forEach(b=>b.onclick=()=>{SEL=[CAL[0],CAL[1],+b.dataset.d];resRender();$('dayview').scrollIntoView({behavior:'smooth'})})}
  fillAd('ad-result','result')}
 $('cp').onclick=()=>copyText(summaryText(),'결과를 복사했어요');
-$('sh').onclick=async()=>{const u=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:SITE.name||'월하 사주',url:u});return}catch(e){if(e&&e.name==='AbortError')return}}copyText(u,'사이트 링크를 복사했어요')};
+$('sh').onclick=async()=>{const u=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:SITE.name||'리프사주',url:u});return}catch(e){if(e&&e.name==='AbortError')return}}copyText(u,'사이트 링크를 복사했어요')};
 
 function route(){const h=location.hash.slice(1)||'home';let v='home';
  if(h.startsWith('in-'))v='inp';else if(h.startsWith('r-'))v='res';
@@ -404,9 +404,9 @@ function route(){const h=location.hash.slice(1)||'home';let v='home';
   if(!C){const ps=profiles();if(!ps.length){location.hash='in-'+PROD;return}PROF=ps[0];C=S.chart(PROF);CAL=[CY,CM];SEL=[CY,CM,NOW.getDate()]}
   if(PROD==='gh'&&!GH){location.hash='in-gh';return}}
  for(const x of ['home','inp','res'])$(x).style.display=x===v?'':'none';
- if(v==='home'){document.title=(SITE.name||'월하 사주')+' - 무료 사주풀이 · 신년운세 · 이번 달 연애운 · 궁합';homeRender()}
- if(v==='inp'){const id=h.slice(3);inpRender(id);document.title=`${PR(id).t} | ${SITE.name||'월하 사주'}`}
- if(v==='res'){document.title=`${PROD==='m-all'?'이번 달 총운':PR(PROD).t} | ${SITE.name||'월하 사주'}`;resRender()}
+ if(v==='home'){document.title=(SITE.name||'리프사주')+' - 무료 사주풀이 · 신년운세 · 이번 달 연애운 · 궁합';homeRender()}
+ if(v==='inp'){const id=h.slice(3);inpRender(id);document.title=`${PR(id).t} | ${SITE.name||'리프사주'}`}
+ if(v==='res'){document.title=`${PROD==='m-all'?'이번 달 총운':PR(PROD).t} | ${SITE.name||'리프사주'}`;resRender()}
  window.scrollTo(0,0);if(v==='res'&&PROD==='day'&&GOVIEW){GOVIEW=false;setTimeout(()=>$('dayview').scrollIntoView(),50)}}
 Promise.all([fetch('site.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('data/texts.json',{cache:'no-cache'}).then(r=>r.json())]).then(([site,tx])=>{
  SITE=site||{};TX=tx;if(SITE.name)$('sname').textContent=SITE.name;
