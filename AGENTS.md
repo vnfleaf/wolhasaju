@@ -1,6 +1,6 @@
 # 월하 사주 — AI 관리 안내
 
-정적 사이트예요. 빌드 과정 없이 파일을 고치면 바로 반영돼요. 자매 사이트: 월하 타로(vnfleaf/moontarot).
+정적 사이트예요. 빌드 과정 없이 파일을 고치면 바로 반영돼요. 자매 사이트: 리프타로(vnfleaf/moontarot).
 
 ## 구조
 - index.html: 운세 고르기(#home) → 입력(#in-<운세>) → 결과(#r-<운세>). 운세 id: chart(정통 사주풀이), daeun(인생 대운), year(신년운세), m-love·m-money·m-work·m-all(이번 달 분야별), day(일별 운세: 달력에서 날짜를 골라 아래에 풀이), gh(궁합). 운세 목록은 index.html의 PRODS.
